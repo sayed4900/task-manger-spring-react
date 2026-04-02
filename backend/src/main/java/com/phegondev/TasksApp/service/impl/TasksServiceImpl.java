@@ -41,8 +41,6 @@ public class TasksServiceImpl implements TaskService {
                 .completed(taskRequest.getCompleted())
                 .priority(taskRequest.getPriority())
                 .dueDate(taskRequest.getDueDate())
-                .createdAt(LocalDateTime.now())
-                .updatedAt(LocalDateTime.now())
                 .user(user)
                 .build();
 
