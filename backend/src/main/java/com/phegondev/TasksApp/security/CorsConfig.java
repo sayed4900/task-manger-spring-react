@@ -15,7 +15,11 @@ public class CorsConfig {
             public void addCorsMappings(CorsRegistry registry) {
                 registry.addMapping("/**")
                         .allowedMethods("GET", "POST", "PUT", "DELETE")
-                        .allowedOrigins("*");
+                        .allowedOrigins(
+                                "https://myapp.com",      // Production frontend
+                                "https://staging.myapp.com",  // Staging
+                                "http://localhost:3000"   // Local development
+                        );
             }
         };
     }
